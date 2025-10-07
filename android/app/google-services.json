@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "107475653514",
+    "firebase_url": "https://huerto-app-b20c8-default-rtdb.firebaseio.com",
+    "project_id": "huerto-app-b20c8",
+    "storage_bucket": "huerto-app-b20c8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:107475653514:android:71743346292d1c31072e73",
+        "android_client_info": {
+          "package_name": "com.example.mihuerto"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnVklucjticS_Zu5kAR4SfHHWmNo7l4yA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
